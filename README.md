@@ -1,8 +1,1 @@
-# keychron
-Settings for Keychron keyboards
-
-## K2
-[Keychron K2](https://github.com/IulianDita/keychron/blob/master/k2.md) page
-
-## K6
-[Keychron K6](https://github.com/IulianDita/keychron/blob/master/k6.md) page
+FACEBOOK.SZABADSÁGA MOST TANTOL PROS AUTOMATÁJA KITESZI AZOKAT FEL HASZNÁLOKAT AKIKNEK NEM SAJÁT NEVÜK NEM SAJÁT ARCUK VAN KINT
